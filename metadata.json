@@ -1,0 +1,6 @@
+{
+  "name": "حرب الكتائب - Brigade Wars",
+  "description": "لعبة استراتيجية إيزومترية ثلاثية الأبعاد لبناء القرى وحروب الكتائب وإدارة الموارد والمعارك الملحمية.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
